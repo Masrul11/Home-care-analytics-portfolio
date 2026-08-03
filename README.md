@@ -2,7 +2,7 @@
 
 A Power BI portfolio project simulating the caregiver scheduling, billing, and payroll reporting problem I solve day-to-day as a Data Analyst at Mir Home Care — rebuilt here with synthetic/sample data so it can be shared publicly.
 
-**Live dashboard:** *[add Publish to Web link here]*
+**Live dashboard:** *file:///Users/mhcmini2/Desktop/project%203/index.html*
 **Author:** Masrul Akhand — [LinkedIn](https://linkedin.com/in/masrul-akhand)
 
 ---
