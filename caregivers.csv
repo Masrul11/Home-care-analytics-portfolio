@@ -1,0 +1,26 @@
+CaregiverID,CaregiverName,Role,Region,HireDate
+CG001,Robert Johnson,LPN,South Metro,2021-08-17
+CG002,Linda Garcia,CNA,West County,2021-02-02
+CG003,Maria Khan,HHA,South Metro,2022-06-02
+CG004,Marcus Johnson,HHA,West County,2021-08-14
+CG005,Priya Clark,LPN,North Metro,2023-02-17
+CG006,Carlos Thomas,LPN,East County,2021-06-09
+CG007,Emily Moore,CNA,North Metro,2022-01-25
+CG008,Robert Taylor,LPN,East County,2023-04-07
+CG009,James Jackson,CNA,West County,2021-03-22
+CG010,Thomas Wilson,LPN,South Metro,2022-12-23
+CG011,Aisha Smith,HHA,East County,2021-03-23
+CG012,David Garcia,Companion Caregiver,East County,2022-04-10
+CG013,John Brown,LPN,East County,2021-08-03
+CG014,Fatima Khan,HHA,South Metro,2021-06-17
+CG015,Priya Anderson,LPN,South Metro,2022-12-03
+CG016,Sarah Smith,HHA,North Metro,2023-04-05
+CG017,Sarah Anderson,LPN,North Metro,2021-08-05
+CG018,Olivia Moore,HHA,West County,2022-02-10
+CG019,Priya Williams,LPN,South Metro,2021-09-10
+CG020,Thomas Martin,LPN,West County,2022-08-21
+CG021,Grace Taylor,HHA,South Metro,2022-06-06
+CG022,Kevin Khan,CNA,North Metro,2021-06-06
+CG023,Carlos Thomas,CNA,West County,2022-01-26
+CG024,Marcus Jackson,LPN,North Metro,2022-11-28
+CG025,Robert Martin,LPN,East County,2021-04-25

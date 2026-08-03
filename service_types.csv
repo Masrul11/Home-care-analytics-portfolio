@@ -1,0 +1,6 @@
+ServiceTypeID,ServiceType,Description
+ST01,Personal Care,"Bathing, dressing, hygiene assistance"
+ST02,Companionship,Non-medical companionship and supervision
+ST03,Skilled Nursing,LPN-level medical care
+ST04,Meal Preparation,Meal planning and preparation
+ST05,Transportation,Transport to appointments/errands
